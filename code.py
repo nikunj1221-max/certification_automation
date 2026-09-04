@@ -1,7 +1,7 @@
 import os
 import pandas as pd
 from PIL import Image, ImageDraw, ImageFont
-
+# something nice isntoo be added soon
 def generate_certificates(
     template_path: str,
     csv_path: str,
