@@ -1,0 +1,1 @@
+Certificate Automation ToolA simple and fast script to automate generating custom certificates from a template and a list of names.Stop filling out certificates by hand. This tool takes a design template and a data list (CSV/TXT/Excel) to create personalized certificates in seconds.
